@@ -1,0 +1,4 @@
+{
+  "width": {"min": 9.9, "max": 10.1, "unit": "mm"},
+  "mass": {"min": 49, "max": 51, "unit": "g"}
+}

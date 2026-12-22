@@ -1,0 +1,55 @@
+{
+  "type": "functional",
+  "status": "PASS",
+  "results": [
+    {
+      "id": "below-minimum",
+      "status": "PASS",
+      "runs": 1,
+      "maxMs": 250.04,
+      "errors": []
+    },
+    {
+      "id": "minimum",
+      "status": "PASS",
+      "runs": 1,
+      "maxMs": 206.28,
+      "errors": []
+    },
+    {
+      "id": "typical",
+      "status": "PASS",
+      "runs": 3,
+      "maxMs": 265.19,
+      "errors": []
+    },
+    {
+      "id": "maximum",
+      "status": "PASS",
+      "runs": 1,
+      "maxMs": 247.95,
+      "errors": []
+    },
+    {
+      "id": "above-maximum",
+      "status": "PASS",
+      "runs": 1,
+      "maxMs": 205.96,
+      "errors": []
+    },
+    {
+      "id": "fraction",
+      "status": "PASS",
+      "runs": 1,
+      "maxMs": 217.41,
+      "errors": []
+    },
+    {
+      "id": "missing-value",
+      "status": "PASS",
+      "runs": 1,
+      "maxMs": 216.38,
+      "errors": []
+    }
+  ]
+}

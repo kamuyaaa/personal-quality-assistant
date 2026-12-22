@@ -1,0 +1,31 @@
+{
+  "type": "manufacturing",
+  "status": "FAIL",
+  "counts": {
+    "PASS": 2,
+    "FAIL": 1,
+    "INVALID": 0
+  },
+  "results": [
+    {
+      "id": "P001",
+      "lot": "L01",
+      "status": "PASS",
+      "errors": []
+    },
+    {
+      "id": "P002",
+      "lot": "L01",
+      "status": "FAIL",
+      "errors": [
+        "width: 10.2 mm outside [9.9, 10.1]"
+      ]
+    },
+    {
+      "id": "P003",
+      "lot": "L01",
+      "status": "PASS",
+      "errors": []
+    }
+  ]
+}

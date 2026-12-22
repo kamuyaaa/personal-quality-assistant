@@ -1,0 +1,6 @@
+{
+  "test_pattern": "test*.py",
+  "timeout_seconds": 600,
+  "report_style": "concise, with prioritized functional fixes",
+  "ollama_model": ""
+}

@@ -1,0 +1,5 @@
+[
+  {"id": "P001", "lot": "L01", "measurements": {"width": 10, "mass": 50}},
+  {"id": "P002", "lot": "L01", "measurements": {"width": 10.2, "mass": 50}},
+  {"id": "P003", "lot": "L01", "measurements": {"width": 9.9, "mass": 51}}
+]

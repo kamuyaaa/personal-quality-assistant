@@ -1,0 +1,13 @@
+{
+  "command": ["node", "quantity.cjs"],
+  "timeoutMs": 5000,
+  "cases": [
+    {"id": "below-minimum", "input": -1, "expected": {"valid": false}},
+    {"id": "minimum", "input": 0, "expected": {"valid": true}},
+    {"id": "typical", "input": 42, "expected": {"valid": true}, "repeat": 3},
+    {"id": "maximum", "input": 100, "expected": {"valid": true}},
+    {"id": "above-maximum", "input": 101, "expected": {"valid": false}},
+    {"id": "fraction", "input": 1.5, "expected": {"valid": false}},
+    {"id": "missing-value", "input": null, "expected": {"valid": false}}
+  ]
+}
